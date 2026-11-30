@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<title>휴지 알림판</title>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="brand" href="index.html"><span id="logo"></span><h1>휴지 알림판</h1></a>
+    <span class="meta" id="place"></span>
+  </header>
+  <p class="quiet" style="margin:0">설치할 기기에서 알맞은 화면을 열고 즐겨찾기해 두세요.</p>
+  <nav class="choices" aria-label="화면 고르기">
+    <a class="choice" href="men.html"><strong>남자 화장실</strong><span>칸 6개를 평면도로 보여 줘요. 입구 화면에 띄워요.</span></a>
+    <a class="choice" href="women.html"><strong>여자 화장실</strong><span>칸 6개를 평면도로 보여 줘요. 입구 화면에 띄워요.</span></a>
+    <a class="choice" href="staff.html"><strong>담당자</strong><span>갈아야 할 칸과 점검할 칸을 보고, 교체를 기록해요.</span></a>
+    <a class="choice" href="receiver.html"><strong>수신</strong><span>마이크로비트를 꽂은 노트북에서 켜 두면 측정값을 받아 판단해요.</span></a>
+  </nav>
+</div>
+<script type="module">
+import { LOGO } from './js/ui.js';
+import { PLACE } from './js/config.js';
+import { DEMO } from './js/store.js';
+document.querySelector('#logo').innerHTML = LOGO;
+document.querySelector('#place').innerHTML = PLACE + (DEMO ? '<span class="demo">데모 모드</span>' : '');
+</script>
+</body>
+</html>

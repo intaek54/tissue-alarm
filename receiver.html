@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<title>휴지 알림판 · 수신</title>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="brand" href="index.html"><span id="logo"></span><h1>휴지 알림판</h1></a>
+    <div><span class="pill">수신</span> <span class="meta">이 노트북에 수신용 마이크로비트를 꽂고 켜 두세요</span></div>
+  </header>
+  <p class="banner" id="banner" hidden></p>
+  <section class="card connect">
+    <button class="btn" id="connect">마이크로비트 연결</button>
+    <button class="btn yellow" id="demo" hidden>데모 시작</button>
+    <button class="btn ghost" id="reset" hidden>데모 데이터 지우기</button>
+    <div><div class="state" id="state">연결 안 됨</div><div class="quiet" id="sub">크롬이나 엣지에서 버튼을 누르고 micro:bit을 고르세요.</div></div>
+  </section>
+  <section class="card tablewrap">
+    <table>
+      <thead><tr><th>칸</th><th>마지막 수신</th><th>거리</th><th>모델 판단</th><th>확률</th><th>잔량</th><th>새 롤 기준</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+</div>
+<script type="module" src="js/receiver.js"></script>
+</body>
+</html>

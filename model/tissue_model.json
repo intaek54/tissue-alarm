@@ -1,0 +1,117 @@
+{
+ "features": [
+  "n",
+  "frac_bad",
+  "frac_far",
+  "med",
+  "std",
+  "delta",
+  "rel_level",
+  "prev_med_gap"
+ ],
+ "classes": [
+  "full",
+  "low",
+  "ok",
+  "refilled",
+  "sensor_error"
+ ],
+ "empty_cm": 13.4,
+ "nodes": [
+  {
+   "leaf": false,
+   "feature": "med",
+   "threshold": 12.425,
+   "left": 1,
+   "right": 10
+  },
+  {
+   "leaf": false,
+   "feature": "frac_bad",
+   "threshold": 0.4165,
+   "left": 2,
+   "right": 7
+  },
+  {
+   "leaf": false,
+   "feature": "prev_med_gap",
+   "threshold": -0.925,
+   "left": 3,
+   "right": 4
+  },
+  {
+   "leaf": true,
+   "probs": {
+    "full": 0.0,
+    "low": 0.0,
+    "ok": 0.0,
+    "refilled": 1.0,
+    "sensor_error": 0.0
+   }
+  },
+  {
+   "leaf": false,
+   "feature": "rel_level",
+   "threshold": 1.325,
+   "left": 5,
+   "right": 6
+  },
+  {
+   "leaf": true,
+   "probs": {
+    "full": 1.0,
+    "low": 0.0,
+    "ok": 0.0,
+    "refilled": 0.0,
+    "sensor_error": 0.0
+   }
+  },
+  {
+   "leaf": true,
+   "probs": {
+    "full": 0.014,
+    "low": 0.0,
+    "ok": 0.986,
+    "refilled": 0.0,
+    "sensor_error": 0.0
+   }
+  },
+  {
+   "leaf": false,
+   "feature": "delta",
+   "threshold": -0.85,
+   "left": 8,
+   "right": 9
+  },
+  {
+   "leaf": true,
+   "probs": {
+    "full": 0.0,
+    "low": 0.0,
+    "ok": 0.0,
+    "refilled": 0.0,
+    "sensor_error": 1.0
+   }
+  },
+  {
+   "leaf": true,
+   "probs": {
+    "full": 0.0,
+    "low": 0.0,
+    "ok": 0.0,
+    "refilled": 0.0,
+    "sensor_error": 1.0
+   }
+  },
+  {
+   "leaf": true,
+   "probs": {
+    "full": 0.0,
+    "low": 1.0,
+    "ok": 0.0,
+    "refilled": 0.0,
+    "sensor_error": 0.0
+   }
+  }
+ ]
+}

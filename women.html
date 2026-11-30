@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<title>휴지 알림판</title>
+</head>
+<body data-room="women">
+<div class="page">
+  <header class="top">
+    <a class="brand" href="index.html"><span id="logo"></span><h1>휴지 알림판</h1></a>
+    <div><span class="pill" id="roomName"></span> <span class="meta" id="time"></span></div>
+  </header>
+  <p class="banner" id="banner" hidden></p>
+  <main class="room">
+    <div class="plan" id="plan" role="list" aria-label="칸 배치"></div>
+    <div class="side">
+      <section class="card">
+        <div class="label">지금 쓸 수 있는 칸</div>
+        <div class="big"><span id="ok">–</span> <small>/ 6칸</small></div>
+        <div id="best" style="font-size:19px;margin-top:6px"></div>
+      </section>
+      <section class="card legend" aria-label="색 안내">
+        <div><i style="background:#1F7A4D"></i><b>넉넉</b><span class="quiet">60% 이상</span></div>
+        <div><i style="background:#E3B505"></i><b>보통</b><span class="quiet">30~60%</span></div>
+        <div><i style="background:#C2410C"></i><b>부족</b><span class="quiet">30% 미만, 곧 갈아요</span></div>
+        <div><i style="background:#FFFFFF;border:2px dashed #8A8984"></i><b>점검</b><span class="quiet">센서를 확인하고 있어요</span></div>
+      </section>
+      <p class="quiet" style="margin:0">1분마다 저절로 새로 고침돼요. 잔량은 센서 특성상 10% 단위예요.</p>
+    </div>
+  </main>
+</div>
+<script type="module" src="js/room.js"></script>
+</body>
+</html>

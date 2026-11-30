@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<title>휴지 알림판 · 담당자</title>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="brand" href="index.html"><span id="logo"></span><h1>휴지 알림판</h1></a>
+    <div><span class="pill">담당자</span> <span class="meta" id="time"></span></div>
+  </header>
+  <p class="banner" id="banner" hidden></p>
+  <div class="cols">
+    <div class="main">
+      <section class="card"><h2>지금 갈아야 할 칸</h2><div id="todo"></div></section>
+      <section class="card"><h2>점검이 필요한 칸</h2><div id="check"></div></section>
+      <section class="card"><h2>곧 부족해질 칸</h2><div id="soon"></div></section>
+    </div>
+    <div class="aside">
+      <section class="card"><h2>한눈에</h2><div class="minis" id="minis"></div></section>
+      <section class="card"><h2>오늘 교체 기록</h2><ul class="log" id="log"></ul><p class="quiet" id="week" style="margin:12px 0 0"></p></section>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/staff.js"></script>
+</body>
+</html>
